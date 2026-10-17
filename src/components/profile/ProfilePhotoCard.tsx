@@ -58,9 +58,8 @@ export const ProfilePhotoCard: React.FC<ProfilePhotoCardProps> = ({ isFlooded })
           </div>
         </div>
 
-        <div className="mt-3 px-2 flex items-center justify-between text-[11px] font-mono text-[#8c6239]">
-          <span>Picture Profile</span>
-          <span>ID // Soleh Wahyu Pratama</span>
+        <div className="mt-3 px-2 flex items-center justify-center text-[11px] font-mono text-[#8c6239]">
+          <span>Soleh Wahyu Pratama</span>
         </div>
       </div>
 

@@ -232,7 +232,6 @@ export const BeachDecorations: React.FC = () => {
 
             {/* Ball shadow tracks the ball along the sand */}
             <motion.g
-              initial={false}
               animate={
                 reduce
                   ? { x: RALLY_PEAK.gx, y: RALLY_PEAK.gy }
@@ -273,7 +272,6 @@ export const BeachDecorations: React.FC = () => {
 
             {/* Ball */}
             <motion.g
-              initial={false}
               animate={
                 reduce
                   ? { x: RALLY_PEAK.x, y: RALLY_PEAK.y }

@@ -11,9 +11,9 @@ export const ArchitectureStage: React.FC<ArchitectureStageProps> = ({ isFlooded 
 
   const pillars = [
     {
-      id: 'automation',
+      id: 'e2e testing',
       icon: <Zap className="w-5 h-5 text-[#0284c7]" />,
-      title: 'Test Automation',
+      title: 'E2E Testing',
       subtitle: 'E2E & Regression Testing Suites',
       desc: 'Designing and executing automated test suites using Playwright. Experienced in writing E2E, regression, and integrated into CI/CD pipelines to ensure consistent release quality.',
       tags: ['Playwright', 'CI/CD', 'GitHub Actions']
